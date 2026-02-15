@@ -1,11 +1,123 @@
+/*
+
+I want to call it by same name 
+
+@font-face{
+    src: url(./Fonts/fonnts.com-Aeonik_Bold.ttf);
+    font-family:'bold';
+}
+
+@font-face{
+    src: url(./Fonts/fonnts.com-Aeonik_Regular.ttf);
+    font-family: 'normal';
+}
+
+@font-face{
+    src: url(./Fonts/fonnts.com-Aeonik_Light.ttf);
+    font-family: 'light';
+}
+*/
+
+/* Root variables
+
+    These are the global parameters (for theme) by one change we can change all the elements.
+
+    --> When we create website it goes with limited no of colors.
+*/
+
+:root{
+    --pri: #FCDEC0;
+    --sec: #E5B299;
+    --tri1: #7D5A50;
+    --tri2: #44281f;
+    --white: white;
+    --black: black;
+    
+}
+
+
+@font-face{
+    src: url(./Fonts/fonnts.com-Aeonik_Bold.ttf);
+    font-family: 'aeonik';
+    font-weight: 700;
+}
+
+@font-face{
+    src: url(./Fonts/fonnts.com-Aeonik_Regular.ttf);
+    font-family: 'aeonik';
+    font-weight: 500;
+}
+
+@font-face{
+    src: url(./Fonts/fonnts.com-Aeonik_Light.ttf);
+    font-family: 'aeonik';
+    font-weight: 300;
+}
 
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: aeonik;
+    color: var(--white);
 }
 
-html,body{
+html,
+body,
+#main{
     height: 100%;
     width: 100%;
+    /* overflow: hidden; */
+}
+
+
+.homePage{
+    height: 100%;
+    width: 100%;
+    background: var(--tri2);
+}
+
+section.allElems{
+    padding: 2rem;
+    display: flex;
+    gap: 2rem;
+}
+
+.elem{
+    height: 22rem;
+    width: 18rem;
+    border-radius: 1rem;
+    position: relative;
+    cursor: pointer;
+    transition: all ease 0.2s;
+    box-shadow: 0px 0px 10px 5px rgba(0,0,0,0.2);
+}
+
+.elem:active{
+    scale: 0.95;
+}
+
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.elem h2{
+    font-weight: 500;
+    font-size: 1.8rem;
+    position: absolute;
+    right: .9rem;
+    bottom: .5rem;
+}
+
+
+.fullElem{
+    height: 100%;
+    width: 100%;
+    background-color: var(--tri2);
+    padding: 4rem;
+    display: none;
 }
