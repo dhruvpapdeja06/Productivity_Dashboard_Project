@@ -29,9 +29,10 @@ I want to call it by same name
     --pri: #FCDEC0;
     --sec: #E5B299;
     --tri1: #7D5A50;
-    --tri2: #44281f;
+    --tri2: #372119;
     --white: white;
     --black: black;
+    --red: red;
     
 }
 
@@ -67,7 +68,7 @@ body,
 #main{
     height: 100%;
     width: 100%;
-    /* overflow: hidden; */
+    overflow: hidden;
 }
 
 
@@ -81,6 +82,8 @@ section.allElems{
     padding: 2rem;
     display: flex;
     gap: 2rem;
+    flex-wrap: wrap;
+    
 }
 
 .elem{
@@ -94,7 +97,7 @@ section.allElems{
 }
 
 .elem:active{
-    scale: 0.95;
+    scale: 0.97;
 }
 
 
@@ -118,6 +121,29 @@ section.allElems{
     height: 100%;
     width: 100%;
     background-color: var(--tri2);
-    padding: 4rem;
     display: none;
+    /* fixed || absolute */
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+}
+
+.fullElem .back{
+    border-radius: .25rem;
+    text-align: center;
+    background: var(--red);
+    padding: .5rem 1.25rem;
+    position: absolute;
+    right: 5%;
+    top: 2%;
+    border: none;
+    font-weight: 500;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.back:active{
+    scale: .97;
 }
